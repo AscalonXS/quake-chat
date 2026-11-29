@@ -27,14 +27,18 @@ export type Quake = {
   id: string
   mag: number
   place: string
+
+  latitude: number
+  longitude: number
   depth_km: number
-  time: number // Unix-время в миллисекундах
+
+  time: number
   url: string | null
 }
 
 export type EarthquakesResponse = {
   events: Quake[]
-  updated_at: number | null // Unix-время в секундах; null — показан сохранённый пример
+  updated_at: number | null
   source: 'usgs' | 'sample'
-  stale: boolean // true — лента недоступна, данные старые
+  stale: boolean
 }

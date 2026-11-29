@@ -1,4 +1,27 @@
-import os, tempfile
+import os
+import sys
+from pathlib import Path
+import tempfile
+
+# ==========================================
+# PROJECT ROOT
+# ==========================================
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+# Make relative paths such as:
+# data/population_cities.csv
+# resolve from C:\Users\USER\quake-chat
+os.chdir(PROJECT_ROOT)
+
+# Allow imports such as:
+# import ask
+# import impacts
+# import quake_simulate
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+
 from dotenv import load_dotenv
 load_dotenv()
 

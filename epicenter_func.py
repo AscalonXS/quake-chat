@@ -1,7 +1,15 @@
 import numpy as np
 import pandas as pd
 
-pop = pd.read_csv("data/population_cities.csv", keep_default_na=False, na_values=[""])
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent
+DATA = BASE_DIR / "data"
+
+pop = pd.read_csv(
+    DATA / "population_cities.csv",
+    keep_default_na=False,
+    na_values=[""]
+)
 LAT = np.radians(pop["lat"].values)
 LON = np.radians(pop["lon"].values)
 P = pop["population"].values

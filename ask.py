@@ -1,9 +1,38 @@
-import json, re
-import ollama, chromadb
+import json
+import re
+from pathlib import Path
+
+import ollama
+import chromadb
+
 from quake_describe import explain_scenario
 from quake_simulate import simulate_area
 
-col = chromadb.PersistentClient(path="chroma_db").get_collection("quake_docs")
+
+# ==========================================
+# PROJECT PATHS
+# ==========================================
+
+BASE_DIR = Path(__file__).resolve().parent
+
+CHROMA_PATH = BASE_DIR / "chroma_db"
+
+
+# ==========================================
+# CHROMADB
+# ==========================================
+
+client = chromadb.PersistentClient(
+    path=str(CHROMA_PATH)
+)
+
+col = client.get_collection("quake_docs")
+
+
+# ==========================================
+# SETTINGS
+# ==========================================
+
 MAX_DISTANCE = 0.6
 
 SCENARIO_HINTS = ("what if", "scenario", "simulate", "simulation", "happening in", "hit ", "hits ", "magnitude", "m7", "m6", "m5")

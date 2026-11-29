@@ -1,0 +1,81 @@
+{
+  "major_roads": [
+    {
+      "name": "Jalan Kirana Avenue",
+      "type": "tertiary",
+      "distance_km": 6.9
+    },
+    {
+      "name": "Jalan Podomoro Avenue",
+      "type": "unclassified",
+      "distance_km": 7.4
+    }
+  ],
+  "bridges_tunnels": [
+    {
+      "name": "The Bridge Function Rooms",
+      "type": "bridge",
+      "distance_km": 1.0
+    },
+    {
+      "name": "Bridgestone",
+      "type": "bridge",
+      "distance_km": 3.1
+    },
+    {
+      "name": "Grand Indonesia Sky Bridge",
+      "type": "bridge",
+      "distance_km": 3.5
+    },
+    {
+      "name": "North Sky Bridge",
+      "type": "bridge",
+      "distance_km": 8.8
+    }
+  ],
+  "open_assembly_spots": [
+    {
+      "name": "Plaza St. Manggarai",
+      "type": "park",
+      "distance_km": 0.8
+    },
+    {
+      "name": "Parkir Mobil Gramedia Matraman",
+      "type": "parking",
+      "distance_km": 1.8
+    },
+    {
+      "name": "Parkir All Seasons",
+      "type": "parking",
+      "distance_km": 3.0
+    },
+    {
+      "name": "Shelter GrabBike",
+      "type": "taxi",
+      "distance_km": 7.2
+    }
+  ],
+  "high_density_hubs": [
+    {
+      "name": "Heartology Cardiovascular Hospital",
+      "type": "hospital",
+      "distance_km": 4.0
+    },
+    {
+      "name": "Siloam Hospitals Mampang",
+      "type": "hospital",
+      "distance_km": 4.8
+    },
+    {
+      "name": "Ruang Cempaka, Mawar, Melati, Gedung Accutecare dan HCU Rumah Sakkit Pelni",
+      "type": "hospital",
+      "distance_km": 5.2
+    },
+    {
+      "name": "Gedung CATHLAB dan Radiologi Rumah Sakit Pelni",
+      "type": "hospital",
+      "distance_km": 5.2
+    }
+  ],
+  "terrain_markers": []
+}

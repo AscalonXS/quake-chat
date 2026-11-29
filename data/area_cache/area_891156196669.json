@@ -1,0 +1,86 @@
+{
+  "major_roads": [
+    {
+      "name": "甲州街道",
+      "type": "trunk",
+      "distance_km": 1.0
+    },
+    {
+      "name": "靖国通り",
+      "type": "primary",
+      "distance_km": 5.0
+    },
+    {
+      "name": "首都高速都心環状線",
+      "type": "motorway",
+      "distance_km": 6.3
+    },
+    {
+      "name": "国道17号",
+      "type": "trunk",
+      "distance_km": 6.9
+    }
+  ],
+  "bridges_tunnels": [
+    {
+      "name": "新宿御苑トンネル",
+      "type": "tunnel",
+      "distance_km": 1.7
+    },
+    {
+      "name": "六本木トンネル",
+      "type": "tunnel",
+      "distance_km": 4.3
+    },
+    {
+      "name": "麻布トンネル",
+      "type": "tunnel",
+      "distance_km": 4.6
+    },
+    {
+      "name": "bridge",
+      "type": "bridge",
+      "distance_km": 4.8
+    }
+  ],
+  "open_assembly_spots": [
+    {
+      "name": "P ARK",
+      "type": "adult gaming centre",
+      "distance_km": 7.0
+    },
+    {
+      "name": "@Park",
+      "type": "parking",
+      "distance_km": 8.1
+    },
+    {
+      "name": "Park",
+      "type": "adult gaming centre",
+      "distance_km": 14.7
+    }
+  ],
+  "high_density_hubs": [
+    {
+      "name": "慶應義塾大学病院",
+      "type": "hospital",
+      "distance_km": 2.5
+    },
+    {
+      "name": "宮内庁病院",
+      "type": "hospital",
+      "distance_km": 6.2
+    },
+    {
+      "name": "附属病院A棟",
+      "type": "hospital",
+      "distance_km": 6.2
+    },
+    {
+      "name": "洗足池",
+      "type": "station",
+      "distance_km": 10.0
+    }
+  ],
+  "terrain_markers": []
+}
