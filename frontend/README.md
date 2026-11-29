@@ -1,6 +1,7 @@
 # Frontend
 
 The web page of the Earthquake Preparedness Assistant: chat, sources, live earthquake panel with a 3D globe.
+The web page of the Earthquake Preparedness Assistant: chat, sources, live earthquake panel.
 React + TypeScript + Vite + Tailwind CSS.
 
 ## Start
@@ -48,6 +49,7 @@ Copy `.env.example` to `.env` to change them.
 | `src/EarthquakePanel.tsx` | Live earthquake panel: globe, selected earthquake, list |
 | `src/QuakeGlobe.tsx` | 3D globe with one dot per earthquake (library: react-globe.gl) |
 | `public/earth.jpg` | Picture of the Earth for the globe, stored locally so it needs no internet |
+| `src/EarthquakePanel.tsx` | Live earthquake panel |
 | `src/useEarthquakes.ts` | Loads the earthquakes and refreshes them every 5 minutes |
 | `src/api.ts` | All requests to the backend |
 | `src/fakeApi.ts` | Fake answers for running without the backend |
@@ -65,4 +67,7 @@ the page uses those and stops asking USGS; no change in the frontend is needed.
 ## Status
 
 Done: dark theme, chat, emergency banner, sources, loading, error and not-found states, real backend, live panel, 3D globe.
+## Status
+
+Done: chat, emergency banner, sources, loading, error and not-found states, real backend, live panel.
 Not done yet: microphone, play-answer button, photo upload, alert banner.
