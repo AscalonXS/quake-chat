@@ -1,0 +1,19 @@
+{
+  "major_roads": [
+    {
+      "name": "Raikos Highway",
+      "type": "tertiary",
+      "distance_km": 1.6
+    }
+  ],
+  "bridges_tunnels": [],
+  "open_assembly_spots": [],
+  "high_density_hubs": [],
+  "terrain_markers": [
+    {
+      "label": "Arn River (river)",
+      "type": "river",
+      "distance_km": 9.4
+    }
+  ]
+}
